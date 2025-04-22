@@ -1,0 +1,11 @@
+{
+  "model_name": "digit_recognition",
+  "version": "1.0.0",
+  "accuracy": 0.9837,
+  "input_shape": [784],
+  "output_classes": 10,
+  "preprocessing": {
+    "normalization": "divide_by_255",
+    "flatten": true
+  }
+}
